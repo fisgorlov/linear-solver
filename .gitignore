@@ -1,0 +1,7 @@
+obj/
+lib/
+a.out
+test_matrix
+test_vector
+*.o
+*.a
